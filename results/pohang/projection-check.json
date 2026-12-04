@@ -1,0 +1,181 @@
+{
+  "sequence": "pohang00",
+  "first": 6000,
+  "last": 6149,
+  "trainingFrames": [
+    6000,
+    6075
+  ],
+  "independentCheckFrames": [
+    6036,
+    6111,
+    6149
+  ],
+  "coverage": {
+    "plane": {
+      "observed_px": 168482,
+      "total_px": 227822,
+      "overlap_px": 56457,
+      "observed_fraction": 0.7395334954482008
+    },
+    "bowl": {
+      "observed_px": 341558,
+      "total_px": 381626,
+      "overlap_px": 109718,
+      "observed_fraction": 0.8950071536006456
+    },
+    "panorama": {
+      "observed_px": 3686400,
+      "total_px": 3686400,
+      "overlap_px": 1269116,
+      "observed_fraction": 1.0
+    }
+  },
+  "heading_clockwise_deg": [
+    -0.53,
+    72.29,
+    144.16,
+    -144.63,
+    -72.85
+  ],
+  "gains": [
+    0.9863633513450623,
+    1.0025660991668701,
+    1.0035951137542725,
+    1.0120443105697632,
+    0.9956161379814148
+  ],
+  "adjacent_horizon_log_intensity_differences": {
+    "0-1": -0.01526747213078842,
+    "1-2": 0.0,
+    "2-3": -0.007357847556997741,
+    "3-4": 0.01739174271186924,
+    "4-0": 0.010362787035546658
+  },
+  "adjacent_horizon_registration_before_px": {
+    "0-1": {
+      "matches": 206,
+      "median_px": 4.591861385381514,
+      "p90_px": 4.906541288301499
+    },
+    "1-2": {
+      "matches": 101,
+      "median_px": 9.246490404447378,
+      "p90_px": 10.0159230545076
+    },
+    "2-3": {
+      "matches": 97,
+      "median_px": 9.604191646712387,
+      "p90_px": 10.44340118141738
+    },
+    "3-4": {
+      "matches": 147,
+      "median_px": 5.109284266889681,
+      "p90_px": 5.660758585023718
+    },
+    "4-0": {
+      "matches": 134,
+      "median_px": 5.886864749752764,
+      "p90_px": 6.19903438608834
+    }
+  },
+  "adjacent_horizon_registration_after_px": {
+    "0-1": {
+      "matches": 199,
+      "median_px": 0.4345609580865519,
+      "p90_px": 0.739245957955152
+    },
+    "1-2": {
+      "matches": 104,
+      "median_px": 0.9087119896389382,
+      "p90_px": 1.748662765813439
+    },
+    "2-3": {
+      "matches": 118,
+      "median_px": 0.8565589565595817,
+      "p90_px": 1.47498706076782
+    },
+    "3-4": {
+      "matches": 145,
+      "median_px": 0.754650352829442,
+      "p90_px": 1.2406547398127004
+    },
+    "4-0": {
+      "matches": 140,
+      "median_px": 0.42022287120416646,
+      "p90_px": 0.9144552219607994
+    }
+  },
+  "per_camera_rotation_vector_AHRS_deg": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.14026619203481483,
+      0.24410190248876365,
+      0.4031703309769825
+    ],
+    [
+      -0.10795675363915141,
+      0.876009791339302,
+      -0.013807605270267176
+    ],
+    [
+      -0.15498315209700617,
+      0.6686719891688173,
+      -0.5371800281751831
+    ],
+    [
+      -0.43211983968363915,
+      0.1546209848038719,
+      -0.1785889235702448
+    ]
+  ],
+  "shared_focal_scale": 0.9828623946737396,
+  "match_panorama_width": 1920,
+  "seam_crop": {
+    "frame": 6036,
+    "cameras": [
+      1,
+      2
+    ],
+    "left": "published",
+    "right": "camera_angles_and_shared_focal_scale_refined",
+    "magnification": 4
+  },
+  "source_body": "AHRS x-forward y-starboard z-down; provided quaternion xyzw maps raw optical frame to AHRS",
+  "camera_mount": "high; optical centres ~2.75m above AHRS; imagery looks down onto canopy",
+  "rig_to_body_center_xy_m": [
+    1.75,
+    0.0
+  ],
+  "boat_length_beam_m": [
+    7.9,
+    2.6
+  ],
+  "water_down_at_ahrs_m": 0.45,
+  "ahrs_median_down": [
+    -0.04273820499133305,
+    -0.03443637640946095,
+    0.9984926548622703
+  ],
+  "roll_pitch_min_median_max_deg": [
+    [
+      -2.397872243669985,
+      2.163298367731603
+    ],
+    [
+      -1.9752670083373103,
+      2.4494319703244387
+    ],
+    [
+      -1.5650301894713927,
+      2.604016350439907
+    ]
+  ],
+  "panorama": "Cyclic distant-direction equirectangular, 360x90 degrees, centered on bow, positive yaw starboard. Raw canopy retained.",
+  "source_mask_profile": "pohang00 high mast 006000–006149 only; near hull and equipment excluded from plane/bowl",
+  "qualifications": "Figure 3 hull station and waterline are estimates. Subject to heave, local depth, parallax and vessel occlusion. No measured berth clearance."
+}

@@ -1,0 +1,25 @@
+{
+  "portable": {
+    "bytes": 69186522,
+    "sha256": "46489a9603cbf1dc1da8582a1e54b2eace98cd6380763263f915de902e596dcf"
+  },
+  "source_vs_offline": {
+    "0": {
+      "mean_channel_error": 0,
+      "changed_fraction": 0
+    },
+    "36": {
+      "mean_channel_error": 0,
+      "changed_fraction": 0
+    },
+    "39": {
+      "mean_channel_error": 0,
+      "changed_fraction": 0
+    },
+    "100": {
+      "mean_channel_error": 0,
+      "changed_fraction": 0
+    }
+  },
+  "network_attempts": 0
+}

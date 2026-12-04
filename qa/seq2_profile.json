@@ -1,0 +1,38 @@
+{
+  "scene": "seq2",
+  "training_frames": [
+    "seq2_00001",
+    "seq2_00002",
+    "seq2_00027"
+  ],
+  "training_observations_sha256": "2d2fdca61d52c7e47d143d6ce2ae4e87e597f3a8bb7946ca8607388b097a2933",
+  "assumptions": "local visual fit in assumed metres; water level and mount residuals are not survey measurements",
+  "water_z": 0.08058101910029304,
+  "cameras": {
+    "front": {
+      "inverse_k": 0.14565552956619865,
+      "tilt_deg": 4.889216172752743
+    },
+    "back": {
+      "tilt_deg": 1.6758330028338349,
+      "roll_deg": 0.945155439401592
+    },
+    "left": {
+      "tilt_deg": 0.605167686342145,
+      "roll_deg": -2.0026587448167015
+    },
+    "right": {
+      "tilt_deg": 5.923726012318027,
+      "roll_deg": -2.0169111363774297
+    }
+  },
+  "bow_plumb_line_rms_undistorted_px": [
+    6.603144246257681,
+    1.0072315751439274
+  ],
+  "calibration_sha256": "26d2eb1d52236086270377a147535320b70519063a76fbf278d3bb66afb909a5",
+  "calib_size": [
+    1280,
+    960
+  ]
+}

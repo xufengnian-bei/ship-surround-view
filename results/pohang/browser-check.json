@@ -1,0 +1,167 @@
+{
+  "engine": "Chromium 151.0.7922.34",
+  "frames": 150,
+  "modes": {
+    "panorama": {
+      "changed_scene_pixel_fraction": 0.77623,
+      "changed_source_pixel_fraction": 0.67872
+    },
+    "top": {
+      "changed_scene_pixel_fraction": 0.25059,
+      "changed_source_pixel_fraction": 0.67872
+    },
+    "overview": {
+      "changed_scene_pixel_fraction": 0.30762,
+      "changed_source_pixel_fraction": 0.67872
+    },
+    "third": {
+      "changed_scene_pixel_fraction": 0.71845,
+      "changed_source_pixel_fraction": 0.67872
+    }
+  },
+  "errors": [],
+  "offlineRequests": 0,
+  "integrated": {
+    "mode": "integrated",
+    "warnings": {
+      "globe": {
+        "red": 1091,
+        "yellow": 1582,
+        "green": 1838
+      },
+      "integrated39": {
+        "guide_pixels": {
+          "red": 1650,
+          "yellow": 2115,
+          "green": 2747
+        },
+        "hull_pixels": 7939,
+        "changed_pixels_on_hull": 0,
+        "blind_patch_horizontal_second_difference": [
+          0.667,
+          0.589
+        ]
+      },
+      "front": {
+        "pixels": {
+          "red": 0,
+          "yellow": 0,
+          "green": 1685
+        },
+        "mean_y_from_top_fraction": {
+          "red": 0,
+          "yellow": 0,
+          "green": 0.826
+        }
+      },
+      "back": {
+        "pixels": {
+          "red": 0,
+          "yellow": 1109,
+          "green": 2410
+        },
+        "mean_y_from_top_fraction": {
+          "red": 0,
+          "yellow": 0.794,
+          "green": 0.663
+        }
+      },
+      "left": {
+        "pixels": {
+          "red": 0,
+          "yellow": 879,
+          "green": 2194
+        },
+        "mean_y_from_top_fraction": {
+          "red": 0,
+          "yellow": 0.836,
+          "green": 0.682
+        }
+      },
+      "right": {
+        "pixels": {
+          "red": 0,
+          "yellow": 406,
+          "green": 1867
+        },
+        "mean_y_from_top_fraction": {
+          "red": 0,
+          "yellow": 0.812,
+          "green": 0.717
+        }
+      }
+    },
+    "transitions": {
+      "0-25": {
+        "mean_channel_error": 45.289,
+        "changed_fraction": 0.9301
+      },
+      "25-36": {
+        "mean_channel_error": 53.566,
+        "changed_fraction": 0.9222
+      },
+      "36-50": {
+        "mean_channel_error": 52.802,
+        "changed_fraction": 0.9351
+      },
+      "50-75": {
+        "mean_channel_error": 46.972,
+        "changed_fraction": 0.9428
+      },
+      "75-95": {
+        "mean_channel_error": 42.642,
+        "changed_fraction": 0.9511
+      },
+      "95-99": {
+        "mean_channel_error": 12.708,
+        "changed_fraction": 0.4564
+      },
+      "99-100": {
+        "mean_channel_error": 0.944,
+        "changed_fraction": 0.0208
+      }
+    },
+    "endpoint": {
+      "mean_channel_error": 0,
+      "changed_fraction": 0
+    },
+    "positionOverlapBowStarboard": 0,
+    "positionOverlapAfterOffsetChange": 0,
+    "zoom_button_and_wheel": [
+      15,
+      26
+    ],
+    "manualPlayback": {
+      "sourceIndexStart": 15,
+      "sourceIndexEnd": 91,
+      "observedProgress": [
+        42
+      ]
+    },
+    "manualAfterSeekingReplayAndLoop": 61
+  },
+  "waterGuidePixels": {
+    "1,2,3": {
+      "red": 0,
+      "yellow": 7630,
+      "green": 25845
+    },
+    "3,6,9": {
+      "red": 25689,
+      "yellow": 21924,
+      "green": 6857
+    }
+  },
+  "verified_source_times": 150,
+  "portable": {
+    "bytes": 69186522,
+    "sha256": "46489a9603cbf1dc1da8582a1e54b2eace98cd6380763263f915de902e596dcf"
+  },
+  "verified": [
+    "Every selected source timestamp and the clip duration in the player",
+    "Manual-only integrated lens holds across playback, pause, seek, replay, loop and view changes; hand adjustment and reset work",
+    "Independently traced canopy and covered areas unchanged in 32 comparisons across four real frames, four directions and two distances while guides appear on water; offset changes reposition the guides",
+    "At 39 percent, all three hull offsets appear with zero changes in sampled vessel pixels; both previously hatched side regions have low high-frequency detail",
+    "Switch viewpoint during playback; compact phone layout; offline portable video seek and playback"
+  ]
+}

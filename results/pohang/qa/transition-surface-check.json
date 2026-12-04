@@ -1,0 +1,76 @@
+{
+  "view": "integrated",
+  "progress_percent": 39,
+  "offsets_m": [
+    1,
+    2,
+    3
+  ],
+  "calibration": "Pohang Canal data; estimated water plane",
+  "source_frame_006149": {
+    "heading_deg": 2.19,
+    "viewport_css_px": [
+      736,
+      510
+    ],
+    "before": {
+      "guide_pixels": {
+        "red": 0,
+        "yellow": 278,
+        "green": 1392
+      },
+      "hull_pixels": 7939,
+      "changed_pixels_on_hull": 0,
+      "blind_patch_horizontal_second_difference": [
+        8.728,
+        10.805
+      ],
+      "duplicate_canopy_patch_detail": 14.654
+    },
+    "after": {
+      "guide_pixels": {
+        "red": 1646,
+        "yellow": 2120,
+        "green": 2779
+      },
+      "hull_pixels": 7939,
+      "changed_pixels_on_hull": 0,
+      "blind_patch_horizontal_second_difference": [
+        0.404,
+        0.552
+      ],
+      "duplicate_canopy_patch_detail": 0.563
+    }
+  },
+  "source_frame_006084_bow": {
+    "before": {
+      "guide_pixels": {
+        "red": 0,
+        "yellow": 277,
+        "green": 1381
+      },
+      "hull_pixels": 7939,
+      "changed_pixels_on_hull": 0,
+      "blind_patch_horizontal_second_difference": [
+        8.11,
+        10.432
+      ],
+      "duplicate_canopy_patch_detail": 14.736
+    },
+    "after": {
+      "guide_pixels": {
+        "red": 1650,
+        "yellow": 2115,
+        "green": 2747
+      },
+      "hull_pixels": 7939,
+      "changed_pixels_on_hull": 0,
+      "blind_patch_horizontal_second_difference": [
+        0.667,
+        0.586
+      ],
+      "duplicate_canopy_patch_detail": 0.548
+    }
+  },
+  "measurement": "Guide pixels are hue-classified RGB changes between guide-on/guide-off screenshots. Hull patches are hand traced on the unmarked virtual model. The last pair measures mean absolute horizontal second difference in guide-off luminance within the left and right formerly hatched patches (8-bit levels). All comparisons are made at equal viewport, frame, offsets and virtual camera pose."
+}

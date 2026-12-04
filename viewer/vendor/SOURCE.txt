@@ -1,0 +1,6 @@
+Three.js 0.162.0 (r162), MIT.
+Distribution: https://registry.npmjs.org/three/-/three-0.162.0.tgz
+three.module.js is the published build/three.module.min.js.
+OrbitControls.js comes from examples/jsm/controls/OrbitControls.js with its
+bare "three" import changed to the local relative "./three.module.js" path.
+License: THREE-LICENSE.txt

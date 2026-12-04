@@ -1,0 +1,70 @@
+{
+  "frame_sequence": "pohang00 · 006000–006149",
+  "max_offset_error_m": 0.000001224791335019404,
+  "checked_vertices": 2700,
+  "centerline": [
+    {
+      "offset_m": 1,
+      "directions": {
+        "bow": {
+          "elevation_deg": -23.45,
+          "visible_in_source": false
+        },
+        "starboard": {
+          "elevation_deg": -55.93,
+          "visible_in_source": false
+        },
+        "stern": {
+          "elevation_deg": -59,
+          "visible_in_source": false
+        },
+        "port": {
+          "elevation_deg": -51.72,
+          "visible_in_source": false
+        }
+      }
+    },
+    {
+      "offset_m": 2,
+      "directions": {
+        "bow": {
+          "elevation_deg": -21.32,
+          "visible_in_source": false
+        },
+        "starboard": {
+          "elevation_deg": -45.7,
+          "visible_in_source": false
+        },
+        "stern": {
+          "elevation_deg": -46.79,
+          "visible_in_source": false
+        },
+        "port": {
+          "elevation_deg": -41.56,
+          "visible_in_source": false
+        }
+      }
+    },
+    {
+      "offset_m": 3,
+      "directions": {
+        "bow": {
+          "elevation_deg": -19.59,
+          "visible_in_source": false
+        },
+        "starboard": {
+          "elevation_deg": -38.23,
+          "visible_in_source": false
+        },
+        "stern": {
+          "elevation_deg": -37.83,
+          "visible_in_source": true
+        },
+        "port": {
+          "elevation_deg": -34.14,
+          "visible_in_source": false
+        }
+      }
+    }
+  ]
+}

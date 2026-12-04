@@ -1,0 +1,61 @@
+{
+  "videos": {
+    "pohang-panorama.mp4": {
+      "codec_name": "h264",
+      "width": 3840,
+      "height": 960,
+      "decoded": 150,
+      "max_timestamp_error_us": 0.0
+    },
+    "浦项运河全景警示线.mp4": {
+      "codec_name": "h264",
+      "width": 3840,
+      "height": 960,
+      "decoded": 150,
+      "max_timestamp_error_us": 0.0
+    }
+  },
+  "startFrame": "006000",
+  "lastFrame": "006149",
+  "samples": {
+    "006000": {
+      "changed_tint_pixels": {
+        "red": 0,
+        "yellow": 1764,
+        "green": 8089
+      },
+      "changed_tint_pixels_inside_manual_foreground": {
+        "red": 0,
+        "yellow": 0,
+        "green": 0
+      },
+      "manual_foreground_pixels": 402051
+    },
+    "006075": {
+      "changed_tint_pixels": {
+        "red": 0,
+        "yellow": 1764,
+        "green": 8078
+      },
+      "changed_tint_pixels_inside_manual_foreground": {
+        "red": 0,
+        "yellow": 0,
+        "green": 0
+      },
+      "manual_foreground_pixels": 402051
+    },
+    "006149": {
+      "changed_tint_pixels": {
+        "red": 0,
+        "yellow": 1761,
+        "green": 8069
+      },
+      "changed_tint_pixels_inside_manual_foreground": {
+        "red": 0,
+        "yellow": 0,
+        "green": 0
+      },
+      "manual_foreground_pixels": 402051
+    }
+  }
+}

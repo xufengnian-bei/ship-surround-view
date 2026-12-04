@@ -1,0 +1,672 @@
+{
+  "pixel_space": "original 640 x 480; zero-based (u, v) from top left",
+  "source": "WSBEV official sample, seq2; annotations from separate raw images",
+  "method": "Manual inspection of original and enlarged crops. The waterline is the lower edge of the black/yellow quay fender at its contact with the water. Each polyline samples that same straight edge over independently visible spans. Indices are NOT corresponding points. Approximate pixel uncertainty 2–3 px. Ripple/reflections introduce additional uncertainty.",
+  "quay_waterline_polylines": {
+    "seq2_00001": {
+      "front": [
+        [
+          22,
+          315
+        ],
+        [
+          109,
+          323
+        ],
+        [
+          161,
+          326
+        ],
+        [
+          246,
+          328
+        ],
+        [
+          310,
+          327
+        ],
+        [
+          378,
+          325
+        ],
+        [
+          450,
+          320
+        ],
+        [
+          489,
+          316
+        ],
+        [
+          549,
+          312
+        ],
+        [
+          599,
+          305
+        ],
+        [
+          626,
+          301
+        ]
+      ],
+      "left": [
+        [
+          408,
+          255
+        ],
+        [
+          438,
+          262
+        ],
+        [
+          465,
+          269
+        ],
+        [
+          490,
+          274
+        ],
+        [
+          514,
+          281
+        ],
+        [
+          537,
+          286
+        ],
+        [
+          564,
+          293
+        ],
+        [
+          585,
+          297
+        ],
+        [
+          611,
+          304
+        ]
+      ],
+      "right": [
+        [
+          35,
+          298
+        ],
+        [
+          47,
+          292
+        ],
+        [
+          60,
+          285
+        ],
+        [
+          80,
+          281
+        ],
+        [
+          100,
+          275
+        ],
+        [
+          120,
+          266
+        ],
+        [
+          143,
+          261
+        ],
+        [
+          162,
+          254
+        ],
+        [
+          182,
+          249
+        ],
+        [
+          199,
+          244
+        ]
+      ]
+    },
+    "seq2_00002": {
+      "front": [
+        [
+          22,
+          244
+        ],
+        [
+          66,
+          244
+        ],
+        [
+          112,
+          245
+        ],
+        [
+          171,
+          245
+        ],
+        [
+          224,
+          245
+        ],
+        [
+          278,
+          244
+        ],
+        [
+          338,
+          244
+        ],
+        [
+          390,
+          243
+        ],
+        [
+          440,
+          242
+        ],
+        [
+          490,
+          242
+        ],
+        [
+          536,
+          241
+        ],
+        [
+          570,
+          240
+        ]
+      ],
+      "left": [
+        [
+          449,
+          249
+        ],
+        [
+          468,
+          251
+        ],
+        [
+          488,
+          252
+        ],
+        [
+          518,
+          254
+        ],
+        [
+          550,
+          258
+        ],
+        [
+          580,
+          262
+        ],
+        [
+          606,
+          265
+        ],
+        [
+          621,
+          267
+        ]
+      ],
+      "right": [
+        [
+          29,
+          266
+        ],
+        [
+          52,
+          258
+        ],
+        [
+          76,
+          252
+        ],
+        [
+          97,
+          248
+        ],
+        [
+          119,
+          242
+        ],
+        [
+          140,
+          238
+        ],
+        [
+          161,
+          235
+        ],
+        [
+          179,
+          234
+        ]
+      ]
+    }
+  },
+  "matched_points": {
+    "seq2_00001": [
+      {
+        "feature": "Black/yellow fender panel joint at its base next to the larger of two pale leaves",
+        "plane": "near waterline",
+        "front": [
+          489,
+          316
+        ],
+        "right": [
+          60,
+          285
+        ]
+      },
+      {
+        "feature": "Two pale leaves, centre of larger floating leaf adjacent to fender; same frame, non-fixed cross-check",
+        "plane": "floating",
+        "front": [
+          490.5,
+          321.2
+        ],
+        "right": [
+          64,
+          286
+        ]
+      },
+      {
+        "feature": "Grey bollard between the cones and the stair, centre of base on quay deck",
+        "plane": "above water",
+        "front": [
+          498,
+          257
+        ],
+        "right": [
+          83,
+          253
+        ]
+      },
+      {
+        "feature": "Single cone to the right of that bollard, centre of base",
+        "plane": "above water",
+        "front": [
+          581,
+          249
+        ],
+        "right": [
+          146,
+          240
+        ]
+      }
+    ],
+    "seq2_00002": [
+      {
+        "feature": "White pipe at right end of quay; visible kink where it meets its reflection",
+        "plane": "at waterline",
+        "front": [
+          578,
+          240
+        ],
+        "right": [
+          191,
+          233
+        ]
+      }
+    ],
+    "seq2_00026": [
+      {
+        "feature": "Dark retaining wall opposite pavilion, surface texture below overhanging green plant; image match confirmed in crops",
+        "plane": "just above waterline, about 2–4 px",
+        "front": [
+          30,
+          238
+        ],
+        "left": [
+          495,
+          253
+        ]
+      },
+      {
+        "feature": "Waterline below the tip of the overhanging green plant; plain surface, lateral position approximated by vertical line",
+        "plane": "approximate waterline",
+        "front": [
+          36,
+          241
+        ],
+        "left": [
+          498,
+          255
+        ]
+      },
+      {
+        "feature": "Bottom of narrow support/seam below transition from dark pavilion fascia to white balustrade",
+        "plane": "slightly above waterline, about 2–6 px",
+        "back": [
+          105,
+          230
+        ],
+        "right": [
+          484,
+          231
+        ]
+      },
+      {
+        "feature": "Base of first balustrade post at that transition",
+        "plane": "above water",
+        "back": [
+          113,
+          216
+        ],
+        "right": [
+          491,
+          218
+        ]
+      }
+    ],
+    "seq2_00004": [
+      {
+        "feature": "Left end of quay, white drainage pipe and reflected pipe form a > corner",
+        "plane": "at waterline",
+        "front": [
+          53,
+          230
+        ],
+        "left": [
+          484,
+          248
+        ]
+      },
+      {
+        "feature": "Right end of same quay, white drainage pipe and its reflection form a < corner",
+        "plane": "at waterline",
+        "front": [
+          532,
+          236
+        ],
+        "right": [
+          172,
+          234
+        ]
+      }
+    ],
+    "seq2_00037": [
+      {
+        "feature": "Light grey rectangular stone foot/plinth, between tree trunks and rockery, distinct lighter left foot just above water",
+        "plane": "near waterline; shoreline rock, exact height unknown",
+        "back": [
+          90,
+          236
+        ],
+        "right": [
+          484,
+          232
+        ]
+      },
+      {
+        "feature": "Light projecting stone on the right edge of the rockery, below suspended pavilion fascia",
+        "plane": "slightly above water, provides independent recognition of same rockery",
+        "back": [
+          160,
+          228
+        ],
+        "right": [
+          520,
+          227
+        ]
+      }
+    ],
+    "seq2_00027": [
+      {
+        "feature": "Water contact directly below the narrow vertical joint/support at the end of the black pavilion fender, beside the white balustrade. The light bracket identifies the same joint in both views.",
+        "plane": "estimated at waterline; weak red-brown to green reflection transition, approx. ±3 px vertically, ±2 px horizontally",
+        "bank": "starboard_pavilion_fascia",
+        "back": [
+          95,
+          237
+        ],
+        "right": [
+          476,
+          231
+        ]
+      },
+      {
+        "feature": "Port retaining wall. Water contact beneath the end of the last white balustrade post, exactly where the white projecting base steps back to the dark-edged low grey wall.",
+        "plane": "waterline directly under the fixed step, ±2–3 px vertically and laterally as the lower wall is smooth",
+        "bank": "port_bank",
+        "back": [
+          557,
+          246
+        ],
+        "left": [
+          165,
+          249
+        ]
+      }
+    ]
+  },
+  "bank_waterline_polylines": {
+    "seq2_00027": {
+      "port_bank": {
+        "front": [
+          [
+            15,
+            243
+          ],
+          [
+            45,
+            241
+          ],
+          [
+            77,
+            238
+          ],
+          [
+            110,
+            236
+          ],
+          [
+            147,
+            233
+          ],
+          [
+            180,
+            231
+          ],
+          [
+            218,
+            229
+          ],
+          [
+            265,
+            225
+          ]
+        ],
+        "back": [
+          [
+            457,
+            234
+          ],
+          [
+            482,
+            237
+          ],
+          [
+            506,
+            239
+          ],
+          [
+            539,
+            244
+          ],
+          [
+            566,
+            248
+          ],
+          [
+            596,
+            252
+          ],
+          [
+            623,
+            257
+          ]
+        ],
+        "left": [
+          [
+            177,
+            247
+          ],
+          [
+            209,
+            248
+          ],
+          [
+            246,
+            251
+          ],
+          [
+            282,
+            251
+          ],
+          [
+            322,
+            253
+          ],
+          [
+            367,
+            254
+          ],
+          [
+            406,
+            254
+          ],
+          [
+            455,
+            255
+          ],
+          [
+            496,
+            255
+          ],
+          [
+            528,
+            254
+          ],
+          [
+            565,
+            253
+          ],
+          [
+            597,
+            251
+          ]
+        ]
+      },
+      "starboard_pavilion_fascia": {
+        "front": [
+          [
+            467,
+            234
+          ],
+          [
+            488,
+            238
+          ],
+          [
+            519,
+            243
+          ],
+          [
+            546,
+            248
+          ],
+          [
+            570,
+            252
+          ],
+          [
+            600,
+            257
+          ],
+          [
+            631,
+            262
+          ]
+        ],
+        "back": [
+          [
+            12,
+            244
+          ],
+          [
+            27,
+            243
+          ],
+          [
+            43,
+            242
+          ],
+          [
+            60,
+            240
+          ],
+          [
+            76,
+            238
+          ],
+          [
+            91,
+            237
+          ]
+        ],
+        "right": [
+          [
+            174,
+            242
+          ],
+          [
+            209,
+            242
+          ],
+          [
+            247,
+            241
+          ],
+          [
+            282,
+            240
+          ],
+          [
+            306,
+            240
+          ],
+          [
+            344,
+            238
+          ],
+          [
+            385,
+            236
+          ],
+          [
+            424,
+            234
+          ],
+          [
+            454,
+            231
+          ],
+          [
+            470,
+            230
+          ]
+        ]
+      }
+    }
+  },
+  "bank_waterline_note": "Two distinct approximately straight contacts. Fit each bank separately. Starboard uses only black pavilion fascia; facing the bow, port is the opposite grey retaining wall. Data contain no surveyed coordinates or metric ground truth."
+}

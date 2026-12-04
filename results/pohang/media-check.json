@@ -1,0 +1,69 @@
+{
+  "videos": {
+    "atlas.mp4": {
+      "codec_name": "h264",
+      "width": 3840,
+      "height": 1668,
+      "decoded": 150,
+      "max_timestamp_error_us": 0.0
+    },
+    "pohang-panorama.mp4": {
+      "codec_name": "h264",
+      "width": 3840,
+      "height": 960,
+      "decoded": 150,
+      "max_timestamp_error_us": 0.0
+    }
+  },
+  "source_ids": [
+    "006000",
+    "006149"
+  ],
+  "source_interval_ms_range": [
+    43.083999999999996,
+    151.565
+  ],
+  "atlas_to_panorama_rgb_mae_max": 0.252,
+  "source_to_preview": {
+    "camera0": {
+      "frames": 150,
+      "max_rgb_mae": 2.034,
+      "median_rgb_mae": 1.895,
+      "correct_time_better_than_shifted": 280,
+      "comparisons": 280,
+      "offset_test_frames": 10
+    },
+    "camera1": {
+      "frames": 150,
+      "max_rgb_mae": 1.975,
+      "median_rgb_mae": 1.896,
+      "correct_time_better_than_shifted": 280,
+      "comparisons": 280,
+      "offset_test_frames": 10
+    },
+    "camera2": {
+      "frames": 150,
+      "max_rgb_mae": 2.021,
+      "median_rgb_mae": 1.955,
+      "correct_time_better_than_shifted": 280,
+      "comparisons": 280,
+      "offset_test_frames": 10
+    },
+    "camera3": {
+      "frames": 150,
+      "max_rgb_mae": 2.031,
+      "median_rgb_mae": 1.997,
+      "correct_time_better_than_shifted": 280,
+      "comparisons": 280,
+      "offset_test_frames": 10
+    },
+    "camera4": {
+      "frames": 150,
+      "max_rgb_mae": 2.206,
+      "median_rgb_mae": 2.092,
+      "correct_time_better_than_shifted": 280,
+      "comparisons": 280,
+      "offset_test_frames": 10
+    }
+  }
+}

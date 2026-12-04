@@ -1,0 +1,57 @@
+{
+  "frame": "006084",
+  "resolution_css": [
+    737,
+    508
+  ],
+  "direction": "bow",
+  "independent_regions": "visible-water-check.json / regions / front",
+  "changed_pixel": "any difference in an RGB channel between lossless on/off screenshots of the same frame",
+  "checks": {
+    "previous_1m_2m_3m": {
+      "occluded_region_pixels": 104569,
+      "changed_on_occluded": 5565,
+      "colors_on_occluded": {
+        "red": 1377,
+        "yellow": 1237,
+        "green": 634
+      },
+      "changed_on_visible_water": 2193,
+      "colors_on_visible_water": {
+        "red": 0,
+        "yellow": 0,
+        "green": 1536
+      }
+    },
+    "corrected_1m_2m_3m": {
+      "occluded_region_pixels": 104569,
+      "changed_on_occluded": 0,
+      "colors_on_occluded": {
+        "red": 0,
+        "yellow": 0,
+        "green": 0
+      },
+      "changed_on_visible_water": 1551,
+      "colors_on_visible_water": {
+        "red": 0,
+        "yellow": 0,
+        "green": 1059
+      }
+    },
+    "corrected_3m_6m_9m": {
+      "occluded_region_pixels": 104569,
+      "changed_on_occluded": 0,
+      "colors_on_occluded": {
+        "red": 0,
+        "yellow": 0,
+        "green": 0
+      },
+      "changed_on_visible_water": 5150,
+      "colors_on_visible_water": {
+        "red": 1042,
+        "yellow": 1457,
+        "green": 1004
+      }
+    }
+  }
+}

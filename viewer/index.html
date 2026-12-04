@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102e34">
+  <title>浦项运河 · 船舶环视</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./player.css">
+</head>
+<body class="player-page">
+<header class="mast"><div class="mast-inner">
+  <div class="brand"><div class="brand-icon"><i class="ic" style="--icon:url(ui/ship.svg)"></i></div>
+    <div><h1>船舶环视<span>360°</span></h1><div class="brand-source">KAIST <em>/</em> POHANG CANAL</div></div>
+  </div>
+  <div class="voyage"><span>韩国 · 浦项运河</span><span class="voyage-id" id="clip-id">航行记录</span></div>
+</div></header>
+<main>
+  <div class="workbench">
+    <section class="scene-col" aria-label="环视与回放">
+      <div class="scene-toolbar"><div class="views" role="group" aria-label="显示视图">
+        <button data-view="integrated" aria-pressed="true"><i class="ic" style="--icon:url(ui/globe.svg)"></i>综合视角</button>
+        <button data-view="panorama" aria-pressed="false"><i class="ic" style="--icon:url(ui/scan-eye.svg)"></i>水平全景</button>
+        <button data-view="top" aria-pressed="false"><i class="ic" style="--icon:url(ui/layers-2.svg)"></i>二维鸟瞰</button>
+        <button data-view="overview" aria-pressed="false"><i class="ic" style="--icon:url(ui/orbit.svg)"></i>3D 环视</button>
+        <button data-view="third" aria-pressed="false"><i class="ic" style="--icon:url(ui/ship.svg)"></i>第三视角</button>
+      </div><button class="reset" id="reset" aria-label="恢复视角" title="恢复当前视图的初始方向和缩放"><i class="ic" style="--icon:url(ui/rotate-ccw.svg)"></i>恢复视角</button></div>
+      <div class="scene-frame">
+        <div class="stage" id="stage">
+          <div id="scene" aria-label="浦项运河交互环视"></div>
+          <div class="view-marker"><span class="marker-dot"></span><span id="projection">球形鸟瞰</span></div>
+          <div class="orientation"><span class="compass"><b id="needle"></b></span><span id="compass-label">相对艏向</span></div>
+          <details class="coverage-key" id="blind-legend" hidden>
+            <summary title="查看近船观测范围"><span class="soft-water-swatch" aria-hidden="true"></span>盲区已柔化<i class="ic" style="--icon:url(ui/chevron-down.svg)" aria-hidden="true"></i></summary>
+            <div class="coverage-panel">
+              <strong id="coverage-title">水面覆盖</strong><span class="coverage-heading">船艏 ↑</span>
+              <svg id="coverage-map" viewBox="0 0 100 100" role="img" aria-labelledby="coverage-title coverage-meaning">
+                <defs><filter id="map-colors" color-interpolation-filters="sRGB">
+                  <feComponentTransfer><feFuncR type="table" tableValues=".27 .68"/><feFuncG type="table" tableValues=".37 .80"/><feFuncB type="table" tableValues=".41 .75"/></feComponentTransfer>
+                </filter></defs>
+                <image id="coverage-mask" x="0" y="0" width="100" height="100" filter="url(#map-colors)"></image>
+                <polygon id="coverage-hull" fill="#fff9e9" stroke="#314542" stroke-width=".45"></polygon>
+              </svg>
+              <div class="coverage-labels" id="coverage-meaning"><span>已观测</span><span>未观测</span><span>本船</span></div>
+              <p>盲区颜色取自邻近画面，仅作示意。</p>
+            </div>
+          </details>
+          <div class="zoom" role="group" aria-label="画面缩放"><button id="zoom-out" aria-label="缩小"><i class="ic" style="--icon:url(ui/minus.svg)"></i></button><output id="zoom-value">1.0×</output><button id="zoom-in" aria-label="放大"><i class="ic" style="--icon:url(ui/plus.svg)"></i></button></div>
+          <div id="loading" role="status">正在打开实拍片段…</div>
+        </div>
+        <div id="flight-controls" class="flight-controls" role="group" aria-label="综合视角镜头">
+          <label for="flight-progress">手动推拉</label><span>球形鸟瞰</span>
+          <input id="flight-progress" type="range" min="0" max="100" step="1" value="0" aria-label="球形鸟瞰到水平全景的镜头进度" disabled>
+          <span>水平全景</span>
+        </div>
+        <section class="transport" aria-label="视频播放控制">
+          <div class="transport-top"><button id="play" class="play" disabled aria-label="播放"><i id="play-icon" class="symbol play-symbol"></i><span id="play-label">播放</span></button>
+            <div class="frame-step"><button id="prev" title="上一帧" aria-label="上一帧" disabled><i class="symbol prev-symbol"></i></button>
+              <button id="next" title="下一帧" aria-label="下一帧" disabled><i class="symbol next-symbol"></i></button></div>
+            <div class="time"><output id="elapsed">00:00.0</output><span> / </span><output id="duration">00:00.0</output></div>
+            <label class="speed"><select id="speed" aria-label="播放速度"><option value=".5">0.5×</option><option selected value="1">1×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
+            <button class="loop" id="loop" aria-pressed="false" aria-label="循环播放" title="循环播放"><i class="symbol loop-symbol"></i><span>循环</span></button>
+          </div>
+          <input id="timeline" type="range" min="0" max="0" step="1" value="0" aria-label="播放进度" disabled>
+          <div class="transport-meta"><span><b id="current-frame">—</b> <span id="total-frames"></span></span><span id="capture">—</span></div>
+        </section>
+        <div class="stage-foot"><span class="stage-hint"><i class="ic" style="--icon:url(ui/mouse.svg)"></i><span id="gesture">拖动环视 · 滚轮缩放</span></span>
+          <div id="presets" role="group" aria-label="快捷视角"></div></div>
+      </div>
+    </section>
+    <aside aria-label="影像和投影信息">
+      <section class="card cameras">
+        <div class="card-heading"><h2><i class="ic" style="--icon:url(ui/video.svg)"></i>五路船载相机</h2>
+          <button class="switch" id="preview-switch" role="switch" aria-label="五路相机预览" aria-checked="true"><b></b></button></div>
+        <div id="camera-content"><div id="camera-grid"></div></div>
+      </section>
+      <section class="card reference" id="reference-card">
+        <div class="card-heading"><h2><i class="ic" style="--icon:url(ui/ruler.svg)"></i>靠泊参考</h2></div>
+        <div class="guide-control"><span>三色警示线</span><button class="switch" id="guide-switch" role="switch" aria-label="船周三色警示线" aria-checked="true"><b></b></button></div>
+        <div class="radii"><div class="radii-strip" id="distances"></div>
+          <label class="spacing" title="选择三条线到船体轮廓的距离"><i class="ic" style="--icon:url(ui/sliders-horizontal.svg)"></i><span aria-hidden="true">间距</span><select aria-label="调整距离线间距" id="offsets">
+            <option value="0.5,1,1.5">0.5 / 1 / 1.5 m</option><option selected value="1,2,3">1 / 2 / 3 m</option><option value="1.5,2.5,3.5">1.5 / 2.5 / 3.5 m</option><option value="3,6,9">3 / 6 / 9 m（宽距）</option></select></label>
+        </div><p class="scale-note"><span id="occlusion-note"></span>线距按估计水面绘制。</p>
+      </section>
+      <section class="card recording" id="recording-card" hidden><div class="card-heading"><h2><i class="ic" style="--icon:url(ui/layers-2.svg)"></i>采集记录</h2></div>
+        <dl><div><dt>数据集</dt><dd>Pohang Canal</dd></div><div><dt>传感器</dt><dd>全向相机 · 水平五路</dd></div><div><dt>采集频率</dt><dd id="capture-rate">—</dd></div></dl>
+      </section>
+    </aside>
+  </div>
+  <footer>影像来源 <a href="https://registry.opendata.aws/pohang-canal-dataset/" target="_blank" rel="noreferrer">Pohang Canal Dataset</a> · Dongha Chung 等，KAIST · <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noreferrer">CC BY-NC 4.0</a></footer>
+</main>
+<dialog id="raw-dialog"><div class="raw-head"><div><h2 id="raw-title"></h2><span id="raw-meta"></span></div>
+  <button id="raw-close" aria-label="关闭相机画面"><i class="ic" style="--icon:url(ui/x.svg)"></i></button></div><canvas id="raw-full"></canvas></dialog>
+<video id="atlas" playsinline muted preload="auto" aria-hidden="true"></video>
+<noscript>请启用 JavaScript 查看环视视频。</noscript>
+<script type="module" src="./pohang-player.js"></script>
+</body></html>

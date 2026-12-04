@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102e34">
+  <title>船舶环视 · WSBEV</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="mast">
+  <div class="mast-inner">
+    <div class="brand"><div class="brand-icon"><i class="ic" style="--icon:url(ui/ship.svg)"></i></div>
+      <div><h1>船舶环视<span>360°</span></h1><div class="brand-source">欧卡智舶 <em>/</em> WSBEV</div></div>
+    </div>
+    <label class="source"><span>实拍帧</span><span class="select-wrap"><select id="frame" aria-label="选择实拍帧" disabled>
+      <option>seq2_00001</option></select></span></label>
+  </div>
+</header>
+<main>
+ <div class="workbench">
+  <section class="scene-col" aria-label="交互环视">
+    <div class="scene-toolbar">
+      <div class="views" role="group" aria-label="显示视图">
+        <button type="button" data-view="top" aria-pressed="true"><i class="ic" style="--icon:url(ui/layers-2.svg)"></i>二维靠泊鸟瞰</button>
+        <button type="button" data-view="overview" aria-pressed="false"><i class="ic" style="--icon:url(ui/orbit.svg)"></i>3D 环视总览</button>
+        <button type="button" data-view="third" aria-pressed="false"><i class="ic" style="--icon:url(ui/scan-eye.svg)"></i>第三视角</button>
+      </div>
+      <button class="reset" id="reset"><i class="ic" style="--icon:url(ui/rotate-ccw.svg)"></i>恢复视角</button>
+    </div>
+    <div class="scene-frame">
+      <div class="stage" id="stage">
+        <div id="scene" aria-label="船舶环视交互画面"></div>
+        <div class="view-marker"><span class="marker-dot"></span><span id="projection">正交俯视</span></div>
+        <div class="orientation" aria-label="船艏在画面中的方向"><span class="compass"><b id="needle"></b></span><span>艏向</span></div>
+        <div class="stage-legend"><span class="hatch"></span>盲区</div>
+        <div class="zoom" role="group" aria-label="缩放"><button id="zoom-out" title="缩小" aria-label="缩小"><i class="ic" style="--icon:url(ui/minus.svg)"></i></button><output id="zoom-value">1.0×</output><button id="zoom-in" title="放大" aria-label="放大"><i class="ic" style="--icon:url(ui/plus.svg)"></i></button></div>
+        <div id="loading" role="status">正在加载实拍画面…</div>
+      </div>
+      <div class="stage-foot"><span class="stage-hint"><i class="ic" style="--icon:url(ui/mouse.svg)"></i><span id="gesture">拖动平移 · 滚轮缩放</span></span>
+        <div id="presets" role="group" aria-label="快捷视角"></div>
+      </div>
+    </div>
+  </section>
+
+  <aside aria-label="环视控制">
+    <section class="card cameras">
+      <div class="card-heading"><h2><i class="ic" style="--icon:url(ui/video.svg)"></i>四路原图</h2>
+        <button class="switch" id="preview-switch" type="button" role="switch" aria-label="四路原图预览" aria-checked="true"><b></b></button></div>
+      <div id="camera-content"><div id="camera-grid"></div><p class="source-meta"><b>WSBEV</b><span>四路同帧</span><span>640 × 480</span></p></div>
+    </section>
+    <section class="card reference">
+      <div class="card-heading"><h2><i class="ic" style="--icon:url(ui/ruler.svg)"></i>靠泊参考</h2></div>
+      <div class="guide-control"><span>距离线示意</span><button class="switch" id="guide-switch" type="button" role="switch" aria-label="船周距离线" aria-checked="true"><b></b></button></div>
+      <div class="radii"><div class="radii-strip" id="distances"></div>
+        <label class="spacing" title="调整轮廓偏移"><i class="ic" style="--icon:url(ui/sliders-horizontal.svg)"></i><select aria-label="调整距离线间距" id="offsets">
+          <option value="0.5,1,1.5">0.5 / 1 / 1.5 m</option>
+          <option selected value="1,2,3">1 / 2 / 3 m</option>
+          <option value="1.5,2.5,3.5">1.5 / 2.5 / 3.5 m</option>
+        </select></label>
+      </div>
+      <div class="clearance"><div><span>船艏净距</span><strong aria-label="无实测值">—</strong></div><div><span>船艉净距</span><strong aria-label="无实测值">—</strong></div></div>
+      <p class="scale-note">尺度待核验，暂无独立测距数据。</p>
+    </section>
+  </aside>
+ </div>
+</main>
+<dialog id="raw-dialog">
+  <div class="raw-head"><div><h2 id="raw-title"></h2><span id="raw-meta"></span></div>
+    <button id="raw-close" aria-label="关闭原图"><i class="ic" style="--icon:url(ui/x.svg)"></i></button></div>
+  <img id="raw-full" alt="">
+</dialog>
+<noscript>请启用 JavaScript 查看交互环视。</noscript>
+<script type="module" src="./app.js"></script>
+<script>if(location.protocol==='file:')document.querySelector('#loading').textContent='请先在项目目录运行 python -m http.server 8765 --bind 127.0.0.1 --directory viewer，再打开 http://127.0.0.1:8765/';</script>
+</body>
+</html>

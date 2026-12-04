@@ -1,0 +1,65 @@
+{
+  "intensity_scale": "0 to 255",
+  "coverage": {
+    "plane": {
+      "exact_mask_matches_geometric_support": true,
+      "measured_region_pixels": 151188,
+      "unobserved_region_pixels": 47745
+    },
+    "bowl": {
+      "exact_mask_matches_geometric_support": true,
+      "measured_region_pixels": 326954,
+      "unobserved_region_pixels": 30532
+    }
+  },
+  "frames": {
+    "006000": {
+      "plane": {
+        "observed_vs_source_mean_channel_error": 3.403,
+        "blind_highpass_rms": 0.44,
+        "before_blind_highpass_rms": 13.052
+      },
+      "bowl": {
+        "observed_vs_source_mean_channel_error": 3.93,
+        "blind_highpass_rms": 0.492,
+        "before_blind_highpass_rms": 13.048
+      }
+    },
+    "006075": {
+      "plane": {
+        "observed_vs_source_mean_channel_error": 3.629,
+        "blind_highpass_rms": 0.451,
+        "before_blind_highpass_rms": 13.092
+      },
+      "bowl": {
+        "observed_vs_source_mean_channel_error": 3.727,
+        "blind_highpass_rms": 0.499,
+        "before_blind_highpass_rms": 13.052
+      }
+    },
+    "006084": {
+      "plane": {
+        "observed_vs_source_mean_channel_error": 3.536,
+        "blind_highpass_rms": 0.453,
+        "before_blind_highpass_rms": 13.089
+      },
+      "bowl": {
+        "observed_vs_source_mean_channel_error": 3.709,
+        "blind_highpass_rms": 0.512,
+        "before_blind_highpass_rms": 13.074
+      }
+    },
+    "006149": {
+      "plane": {
+        "observed_vs_source_mean_channel_error": 3.647,
+        "blind_highpass_rms": 0.428,
+        "before_blind_highpass_rms": 13.107
+      },
+      "bowl": {
+        "observed_vs_source_mean_channel_error": 4.016,
+        "blind_highpass_rms": 0.496,
+        "before_blind_highpass_rms": 13.03
+      }
+    }
+  }
+}
